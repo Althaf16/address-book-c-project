@@ -16,5 +16,5 @@ This project reads student records from a CSV file and displays the details of a
 ## How to Run
 1. Compile the program:
    ```bash
-   gcc address_book.c
+   gcc address_book.c (name as given by the user)
    ./a.out (To Run)
